@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maître Souad Zitouni - Avocate au Pontet et Cavaillon | Droit immobilier, Commercial, Sociétés</title>
+<meta name="description" content="Maître Souad Zitouni, avocate au Pontet (84) et Cavaillon. Droit immobilier, droit commercial, droit des sociétés. Consultations sur rendez-vous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--primary:#8B6F4E;--primary-dark:#6B5237;--primary-light:#C4A882;--primary-pale:#E8DDD0;--bg:#F5F3F0;--bg-light:#FAF8F6;--text:#2A2118;--text-light:#5A5048}
+body{font-family:'Inter',sans-serif;color:var(--text);line-height:1.7}
+h1,h2,h3,h4{font-family:'Lora',serif;color:var(--text)}
+img{max-width:100%;height:auto}
+a{color:var(--primary-dark);text-decoration:none;transition:color .2s}
+a:hover{color:var(--primary)}
+
+header{background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05);position:sticky;top:0;z-index:100}
+.header-inner{max-width:1060px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo-text{font-family:'Lora',serif;font-size:1.15rem;font-weight:600;color:var(--text)}
+.logo-text small{display:block;font-family:'Inter',sans-serif;font-size:.73rem;color:var(--primary-dark);font-weight:400;letter-spacing:.4px;text-transform:uppercase}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--text);font-weight:500;font-size:.88rem}
+nav a:hover{color:var(--primary-dark)}
+.btn-cta{background:var(--primary-dark);color:#fff!important;padding:8px 20px;border-radius:4px;font-weight:500;font-size:.88rem;transition:background .2s}
+.btn-cta:hover{background:var(--primary)}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--text)}
+
+.hero{position:relative;min-height:65vh;display:flex;align-items:center;background:linear-gradient(135deg,var(--primary-pale) 0%,#fff 50%,var(--bg-light) 100%)}
+.hero-inner{max-width:1060px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero-text .badge{display:inline-block;background:var(--primary-dark);color:#fff;padding:4px 14px;border-radius:3px;font-size:.72rem;font-weight:600;letter-spacing:.4px;text-transform:uppercase;margin-bottom:18px}
+.hero-text h1{font-size:2.4rem;font-weight:700;line-height:1.2;margin-bottom:14px}
+.hero-text h1 span{color:var(--primary-dark)}
+.hero-text .desc{font-size:1.02rem;color:var(--text-light);margin-bottom:28px;max-width:440px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:var(--primary-dark);color:#fff;padding:13px 30px;border-radius:4px;font-weight:600;transition:transform .2s,background .2s;display:inline-block}
+.btn-primary:hover{background:var(--primary);transform:translateY(-2px);color:#fff}
+.btn-outline{border:2px solid var(--primary-dark);color:var(--primary-dark);padding:11px 28px;border-radius:4px;font-weight:600;transition:all .2s;display:inline-block}
+.btn-outline:hover{background:var(--primary-dark);color:#fff}
+.hero-visual{background:var(--primary-pale);border-radius:8px;height:380px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-visual::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(45deg,var(--primary-dark) 0%,var(--primary) 50%,var(--primary-light) 100%);opacity:.15}
+.hero-icon{font-size:5rem;position:relative;z-index:1}
+
+section{padding:72px 24px}
+.container{max-width:1060px;margin:0 auto}
+.section-title{text-align:center;margin-bottom:44px}
+.section-title h2{font-size:1.9rem;margin-bottom:10px}
+.section-title p{color:var(--text-light);max-width:550px;margin:0 auto;font-size:.93rem}
+.section-title h2::after{content:'';display:block;width:36px;height:2px;background:var(--primary-dark);margin:12px auto 0}
+
+.bar-accent{background:var(--primary-dark);color:#fff;text-align:center;padding:18px 24px}
+.bar-inner{max-width:1060px;margin:0 auto;display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
+.bar-inner .stat strong{display:block;font-size:1.6rem;font-family:'Lora',serif}
+.bar-inner .stat span{font-size:.83rem;opacity:.85}
+
+.domaines-bg{background:var(--bg-light)}
+.domaines-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.domaine-card{background:#fff;border-radius:6px;padding:32px 24px;text-align:center;transition:transform .3s,box-shadow .3s;border-top:3px solid var(--primary)}
+.domaine-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.domaine-card .icon{font-size:1.8rem;margin-bottom:12px}
+.domaine-card h3{font-size:1.05rem;margin-bottom:10px}
+.domaine-card p{font-size:.88rem;color:var(--text-light);line-height:1.6}
+
+.about-section{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-visual{background:var(--primary-pale);border-radius:6px;height:340px;display:flex;align-items:center;justify-content:center}
+.about-icon{font-size:4rem}
+.about-text h2{font-size:1.7rem;margin-bottom:14px}
+.about-text h2::after{content:'';display:block;width:36px;height:2px;background:var(--primary-dark);margin:12px 0 0}
+.about-text p{margin-top:14px;color:var(--text-light);font-size:.93rem}
+
+.cabinets-section{background:var(--bg-light)}
+.cabinets-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.cabinet-card{background:#fff;border-radius:6px;padding:28px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.cabinet-card h3{font-size:1.1rem;margin-bottom:12px;color:var(--primary-dark)}
+.cabinet-card p{font-size:.9rem;color:var(--text-light);margin-bottom:8px}
+.cabinet-card .addr{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.cabinet-card .addr .ico{width:28px;height:28px;background:var(--primary-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.75rem;color:var(--primary-dark)}
+
+.contact-section{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact-info h3{font-size:1.2rem;margin-bottom:18px}
+.contact-detail{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}
+.contact-detail .ico{width:34px;height:34px;background:var(--primary-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.9rem;color:var(--primary-dark)}
+.contact-detail p{font-size:.9rem;color:var(--text-light)}
+.contact-detail strong{color:var(--text);display:block;margin-bottom:2px}
+.map-wrap{width:100%;height:300px;border-radius:6px;overflow:hidden}
+.map-wrap iframe{width:100%;height:100%;border:0}
+
+footer{background:var(--text);color:rgba(255,255,255,.65);padding:36px 24px;text-align:center;font-size:.83rem}
+footer a{color:rgba(255,255,255,.8)}
+
+@media(max-width:768px){
+.hero-inner{grid-template-columns:1fr;text-align:center}
+.hero-text .desc{margin:0 auto 28px}
+.hero-btns{justify-content:center}
+.hero-visual{height:200px;margin-top:20px}
+.domaines-grid{grid-template-columns:1fr}
+.about-grid{grid-template-columns:1fr}
+.cabinets-grid{grid-template-columns:1fr}
+.contact-grid{grid-template-columns:1fr}
+nav{display:none;width:100%;flex-direction:column;gap:8px;padding-top:12px}
+nav.active{display:flex}
+.menu-toggle{display:block}
+.hero-text h1{font-size:1.8rem}
+.bar-inner{gap:24px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="header-inner">
+<div class="logo-text">Maître Souad Zitouni<small>Avocate - Barreau d'Avignon</small></div>
+<button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('active')">&#9776;</button>
+<nav>
+<a href="#domaines">Domaines</a>
+<a href="#cabinet">Le cabinet</a>
+<a href="#cabinets">Nos adresses</a>
+<a href="#contact" class="btn-cta">Prendre rendez-vous</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="hero-text">
+<span class="badge">Cabinet d'avocats - Le Pontet & Cavaillon</span>
+<h1>Votre avocate <span>à vos côtés</span> pour défendre vos droits</h1>
+<p class="desc">Maître Souad Zitouni vous accompagne en droit immobilier, droit commercial et droit des sociétés. Deux cabinets au Pontet et à Cavaillon pour un conseil de proximité.</p>
+<div class="hero-btns">
+<a href="tel:0490390285" class="btn-primary">04 90 39 02 85</a>
+<a href="#domaines" class="btn-outline">Nos domaines</a>
+</div>
+</div>
+<div class="hero-visual"><div class="hero-icon">&#9878;</div></div>
+</div>
+</section>
+
+<div class="bar-accent">
+<div class="bar-inner">
+<div class="stat"><strong>2 cabinets</strong><span>Le Pontet & Cavaillon</span></div>
+<div class="stat"><strong>Proximité</strong><span>Conseil personnalisé</span></div>
+<div class="stat"><strong>Sur RDV</strong><span>Du lundi au vendredi</span></div>
+</div>
+</div>
+
+<section id="domaines" class="domaines-bg">
+<div class="container">
+<div class="section-title">
+<h2>Domaines d'intervention</h2>
+<p>Une expertise juridique complète au service des particuliers et des entreprises</p>
+</div>
+<div class="domaines-grid">
+<div class="domaine-card">
+<div class="icon">&#127968;</div>
+<h3>Droit immobilier</h3>
+<p>Contentieux locatifs, copropriété, construction, vente immobilière. Défense de vos droits de propriété et résolution de litiges fonciers.</p>
+</div>
+<div class="domaine-card">
+<div class="icon">&#128188;</div>
+<h3>Droit commercial</h3>
+<p>Rédaction et contentieux de contrats commerciaux, recouvrement de créances, litiges entre partenaires commerciaux et concurrence déloyale.</p>
+</div>
+<div class="domaine-card">
+<div class="icon">&#127970;</div>
+<h3>Droit des sociétés</h3>
+<p>Création, modification et dissolution de sociétés. Conseil en gouvernance, cessions de parts et accompagnement des dirigeants.</p>
+</div>
+<div class="domaine-card">
+<div class="icon">&#9878;</div>
+<h3>Contentieux civil</h3>
+<p>Représentation devant les tribunaux pour tout litige civil. Médiation, négociation amiable et procédures judiciaires.</p>
+</div>
+<div class="domaine-card">
+<div class="icon">&#128101;</div>
+<h3>Regroupement familial</h3>
+<p>Accompagnement dans les procédures de regroupement familial, constitution du dossier et suivi administratif complet.</p>
+</div>
+<div class="domaine-card">
+<div class="icon">&#128221;</div>
+<h3>Conseil juridique</h3>
+<p>Consultations sur rendez-vous pour évaluer votre situation, analyser vos droits et définir la meilleure stratégie juridique.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="cabinet" class="about-section">
+<div class="container">
+<div class="about-grid">
+<div class="about-visual"><div class="about-icon">&#128218;</div></div>
+<div class="about-text">
+<h2>Un engagement d'excellence</h2>
+<p>Maître Souad Zitouni est inscrite au Barreau d'Avignon. Elle met son expérience et sa rigueur au service de ses clients, particuliers comme professionnels.</p>
+<p>Le cabinet intervient dans un large éventail de domaines juridiques avec un objectif constant : apporter des solutions concrètes et adaptées à chaque situation.</p>
+<p>Présente sur deux sites au Pontet et à Cavaillon, Maître Zitouni offre un accompagnement de proximité dans tout le Vaucluse et au-delà.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="cabinets" class="cabinets-section">
+<div class="container">
+<div class="section-title">
+<h2>Nos deux cabinets</h2>
+<p>Deux adresses dans le Vaucluse pour vous recevoir au plus près</p>
+</div>
+<div class="cabinets-grid">
+<div class="cabinet-card">
+<h3>&#128205; Cabinet du Pontet</h3>
+<div class="addr"><div class="ico">&#128205;</div><p><strong>4 Bis rue Panisset</strong>84130 Le Pontet</p></div>
+<p><strong>Téléphone :</strong> 04 90 39 02 85</p>
+</div>
+<div class="cabinet-card">
+<h3>&#128205; Cabinet de Cavaillon</h3>
+<div class="addr"><div class="ico">&#128205;</div><p><strong>23 cours Gambetta</strong>84300 Cavaillon</p></div>
+<p><strong>Téléphone :</strong> 04 90 04 52 38 / 04 90 04 80 15</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact-section">
+<div class="container">
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Prendre rendez-vous</h3>
+<div class="contact-detail">
+<div class="ico">&#128222;</div>
+<div><strong>Téléphone principal</strong><p>04 90 39 02 85</p></div>
+</div>
+<div class="contact-detail">
+<div class="ico">&#9993;</div>
+<div><strong>Email</strong><p>souad.zitouni-avocat@hotmail.fr</p></div>
+</div>
+<div class="contact-detail">
+<div class="ico">&#128197;</div>
+<div><strong>Horaires</strong><p>Du lundi au vendredi sur rendez-vous<br>Fermé le vendredi après-midi</p></div>
+</div>
+<div class="contact-detail">
+<div class="ico">&#128205;</div>
+<div><strong>Cabinet principal</strong><p>4 Bis rue Panisset, 84130 Le Pontet</p></div>
+</div>
+</div>
+<div class="map-wrap">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2880!2d4.8629!3d43.9549!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b5eb5e0d8b6b9b%3A0x0!2s4+Bis+Rue+Panisset%2C+84130+Le+Pontet!5e0!3m2!1sfr!2sfr!4v1" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>Maître Souad Zitouni - Avocate au Barreau d'Avignon | Le Pontet & Cavaillon</p>
+<p style="margin-top:8px;">04 90 39 02 85 | souad.zitouni-avocat@hotmail.fr</p>
+</div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t){t.scrollIntoView({behavior:'smooth'});document.querySelector('nav').classList.remove('active')}})});
+</script>
+</body>
+</html>
